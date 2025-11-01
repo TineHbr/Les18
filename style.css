@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #639D62;
+}
+@media only screen and (min-width: 768px) {
+    body{background-color:#B081B1;
+    }
+}
+header{
+    height: 200px;
+}
+@media only screen and (min-width: 768px) {
+    header{height: 500px;
+    }
+}
+header h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 2rem;
+    color:rgb(160, 4, 4) ;
+    background-image: url(afbeeldingen/brecht.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 70px 25px 70px 25px;
+}
+@media only screen and (min-width: 768px) {
+    header h1{
+    font-family: "BBH Sans Hegarty", sans-serif;
+    font-size: 4rem;
+    font-style:oblique;
+    color:rgb(160, 4, 4) ;
+    background-image: url(afbeeldingen/brecht.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding: 200px 25px 200px 25px;
+    }
+}
+
+main{
+    display: block;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+@media only screen and (min-width: 768px) {
+    main{
+        display: flex;
+    }
+}
+
+.artikel{
+    display: flex;
+    margin: 15px;
+    background-color:#9c629d;
+}
+.artikel p {
+    width: 65%;
+}
+.artikel img {
+    width: 30%;
+    height: 30%
+}
+
+[class*="col-"]{
+    width: 100%;
+}
+@media only screen and (min-width: 768px) {
+    [class*="col-"]{
+        float: left;
+        padding: 15px;
+}
+.col-2 {
+    width: 16.66%;  
+}
+.col-9 {
+    width: 75%;    
+}
+}
+footer{
+    background-color: grey;
+    color:darkgreen;
+    padding: 20px;
+}
